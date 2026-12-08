@@ -20,5 +20,6 @@ public class Calculator {
         System.out.println("Addition (5 + 3): " + calc.add(5, 3));
 
         System.out.println("Subtraction (5 - 3): " + calc.subtract(5, 3));
-    }
+System.out.println("Automatic Jenkins CI Build Successful!");
+}
 }
