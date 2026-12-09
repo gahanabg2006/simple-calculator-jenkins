@@ -46,7 +46,7 @@ pipeline {
             steps {
                 echo 'Starting SonarQube analysis'
                 withSonarQubeEnv('SonarQube')  {
-                    bat 'mvn sonar:sonar'
+                    bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:5.5.0.6356:sonar'
                 }
             }
         }
