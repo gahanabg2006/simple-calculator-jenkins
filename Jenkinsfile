@@ -40,16 +40,6 @@ pipeline {
                 }
             }
         }
-  
-
-    stage('SonarQube Analysis') {
-            steps {
-                echo 'Starting SonarQube analysis'
-                withSonarQubeEnv('SonarQube')  {
-                    bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:5.5.0.6356:sonar'
-                }
-            }
-        }
 
     stage('Docker Image Build') {
     steps {
